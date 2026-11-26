@@ -612,7 +612,6 @@ function AssetCard({ asset, lang, onInfo }: { asset: (typeof ASSETS)[number]; la
         <div style={{ fontFamily: UI, fontSize: 9, letterSpacing: "0.3em", color: C.goldText, textTransform: "uppercase" }}>{x.type}</div>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 16, marginTop: 10, flexWrap: "wrap" }}>
           <h3 style={{ fontFamily: HEADING, fontSize: "clamp(21px, 1.7vw, 25px)", fontWeight: 400, color: C.white, lineHeight: 1.2 }}>{x.place}</h3>
-          <span style={{ fontFamily: HEADING, fontSize: "clamp(21px, 1.7vw, 25px)", color: C.goldText, whiteSpace: "nowrap" }}>{formatPrice(asset.price, lang)}</span>
         </div>
         <div style={{ height: 1, background: C.blackBorder, margin: "20px 0 18px" }} />
         {x.kpis && (
@@ -1014,7 +1013,7 @@ function Contacto({ lang }: { lang: Lang }) {
       if (lead.assetId) {
         const x = ACT.es.assets[lead.assetId];
         const as = ASSETS.find(a => a.id === lead.assetId)!;
-        fd.append("activo_interes", `${as.ref} · ${x.type} — ${x.place} · ${formatPrice(as.price, "es")}`);
+        fd.append("activo_interes", `${as.ref} · ${x.type} — ${x.place}`);
       }
       if (lead.busqueda) fd.append("encargo_busqueda", lead.busqueda);
     }

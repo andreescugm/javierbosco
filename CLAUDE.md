@@ -26,7 +26,7 @@ La web está en **modo claro** (crema + oro apagado). La versión oscura "obsidi
 ### Datos de negocio que se muestran
 - Rango de operaciones: **desde 700.000 € hasta 200 M€** (único en toda la web: La firma, FAQ, slider del buscador y escala de tickets).
 - Lema: **"Si alguien quiere algo, lo conseguimos."** Es el titular de la sección Activos.
-- Sección Activos = muestra ORIENTATIVA (`src/activos.ts`): nunca dirección exacta ni datos que identifiquen el activo o al propietario. Formato: tipo — zona · precio · características nicho (o KPIs: edificabilidad, WAULT, ocupación, yield…). Sustituir por activos reales cuando el cliente los facilite.
+- Sección Activos = muestra ORIENTATIVA (`src/activos.ts`): nunca dirección exacta ni datos que identifiquen el activo o al propietario. Formato: tipo — zona · características nicho (SIN precio: no se muestran precios en las fichas) (o KPIs: edificabilidad, WAULT, ocupación, yield…). Sustituir por activos reales cuando el cliente los facilite.
 - NO publicar cifras de track record (nº de operaciones, años, mayor operación) salvo que el cliente las confirme por escrito.
 - Email público: javierbosco@javierbosco.com (Zoho). El formulario envía a **javierboscointerno@gmail.com** vía FormSubmit (constantes en `src/legal.tsx`).
 
