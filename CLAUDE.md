@@ -28,7 +28,7 @@ La web está en **modo claro** (crema + oro apagado). La versión oscura "obsidi
 - Lema: **"Si alguien quiere algo, lo conseguimos."** Es el titular de la sección Activos.
 - Sección Activos = muestra ORIENTATIVA (`src/activos.ts`): nunca dirección exacta ni datos que identifiquen el activo o al propietario. Formato: tipo — zona · características nicho (SIN precio: no se muestran precios en las fichas) (o KPIs: edificabilidad, WAULT, ocupación, yield…). Sustituir por activos reales cuando el cliente los facilite.
 - NO publicar cifras de track record (nº de operaciones, años, mayor operación) salvo que el cliente las confirme por escrito.
-- Email público: javierbosco@javierbosco.com (Zoho). El formulario envía a **javierboscointerno@gmail.com** vía FormSubmit (constantes en `src/legal.tsx`).
+- Email único (público y formulario): **boscointerno@gmail.com** vía FormSubmit (constantes en `src/legal.tsx`). No usar javierbosco@javierbosco.com ni javierboscointerno@gmail.com.
 
 ### Paleta (constante `C` en `src/App.tsx`; ojo: "black" = fondo claro, "white" = texto oscuro)
 - Fondo crema: #F5F2EB · Fondo secundario: #EAE7E0 · Líneas: #D5D0C8

@@ -21,7 +21,7 @@ npm run preview   # sirve docs/ en local
 - `public/img/` — imágenes optimizadas (WebP).
 
 ## Formulario
-Envía por FormSubmit a `javierboscointerno@gmail.com`. La primera vez que se usa un email nuevo, FormSubmit manda un correo de activación a esa dirección: hay que pulsar el enlace para que empiecen a llegar las solicitudes.
+Envía por FormSubmit a `boscointerno@gmail.com`. La primera vez que se usa un email nuevo, FormSubmit manda un correo de activación a esa dirección: hay que pulsar el enlace para que empiecen a llegar las solicitudes.
 
 ## Despliegue
 Push a `main` → la Action `.github/workflows/deploy.yml` compila y hace commit de `docs/` → GitHub Pages publica en https://javierbosco.com.

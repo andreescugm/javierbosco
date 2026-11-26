@@ -12,8 +12,8 @@ export const TITULAR = {
   registro: "",    // Solo si es sociedad: "Inscrita en el Registro Mercantil de Madrid, Tomo X, Folio Y, Hoja M-Z"
 };
 
-export const EMAIL_PUBLICO = "javierbosco@javierbosco.com";
-export const EMAIL_FORMULARIO = "javierboscointerno@gmail.com";
+export const EMAIL_PUBLICO = "boscointerno@gmail.com";
+export const EMAIL_FORMULARIO = "boscointerno@gmail.com";
 const DOMINIO = "javierbosco.com";
 const ACTUALIZADO = "30 de septiembre de 2026";
 
